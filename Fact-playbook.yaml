@@ -1,0 +1,24 @@
+---
+- name: "Fact Playbook"
+  hosts: all 
+
+  tasks:
+    - name: Display Hostname
+      debug: 
+        var: ansible_hostname
+
+    - name: Display Operating System
+      debug: 
+        var: ansible_distribution
+
+    - name: Display OS Version
+      debug: 
+        var: ansible_distribution_version
+    
+    - name: Display Kernel Version
+      debug: 
+        var: ansible_kernel
+      
+    - name: Display Architecture
+      debug: 
+        var: ansible_architecture
