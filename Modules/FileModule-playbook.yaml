@@ -19,3 +19,4 @@
       copy:
         src: /tmp/test/test.txt
         dest: /tmp/test.txt
+
