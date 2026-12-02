@@ -1,0 +1,19 @@
+---
+- name: Install Packages
+  hosts: all
+  become: yes
+
+  tasks: 
+    - name: Install Multiple Packages
+      apt:
+        name: "{{ item }}"
+        state: present
+
+      loop:
+        - git 
+        - curl
+        - nginx
+
+  when: ansible_distribution == "Ubuntu"
+
+  
