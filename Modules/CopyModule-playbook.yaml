@@ -1,0 +1,15 @@
+---
+- name: Create and Copy File
+  hosts: all
+  become: yes
+
+  tasks: 
+    - name: Create a file
+      CreateFile:
+        path: test.txt
+        state: touch
+
+    - name: Copy the file to remote server
+      CopyFile:
+        src: test.txt
+        dest: /tmp/test.txt

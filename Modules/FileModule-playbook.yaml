@@ -1,0 +1,11 @@
+---
+- name: Create Directory
+  hosts: all
+  become: yes
+
+  tasks: 
+    - name: Create a directory
+      file: 
+        path: /tmp/test
+        state: directory
+        

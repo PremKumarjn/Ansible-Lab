@@ -5,8 +5,8 @@
 
   tasks: 
    - name: Install Nginx
-      apt: 
-        name: nginx
-        state: present
+     apt: 
+      name: nginx
+      state: present
 
         
