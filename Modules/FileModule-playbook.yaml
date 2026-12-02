@@ -12,11 +12,16 @@
     - name: Create a file inside directory
       file: 
         path: /tmp/test/test.txt
-        content: "Hello World"
         state: touch
+        
+    - name: write content to the file
+      copy: 
+        content: "This is a test file created by Ansible"
+        dest: /tmp/test/test.txt
 
     - name: Copy the file to remote server
       copy:
         src: /tmp/test/test.txt
         dest: /tmp/test.txt
+
 
