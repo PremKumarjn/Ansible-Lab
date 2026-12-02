@@ -6,10 +6,16 @@
   tasks: 
     - name: Create a directory
       file: 
-        path: /tmp/test.txt
+        path: /tmp/test
         state: directory
     
+    - name: Create a file inside directory
+      file: 
+        path: /tmp/test/test.txt
+        content: "Hello World"
+        state: touch
+
     - name: Copy the file to remote server
       copy:
-        src: test.txt
+        src: /tmp/test/test.txt
         dest: /tmp/test.txt
