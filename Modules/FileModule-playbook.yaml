@@ -6,6 +6,10 @@
   tasks: 
     - name: Create a directory
       file: 
-        path: /tmp/test
+        path: /tmp/test.txt
         state: directory
-        
+    
+    - name: Copy the file to remote server
+      copy:
+        src: test.txt
+        dest: /tmp/test.txt
