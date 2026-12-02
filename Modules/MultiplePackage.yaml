@@ -13,7 +13,7 @@
         - git 
         - curl
         - nginx
+        - ansible
 
   when: ansible_distribution == "Ubuntu"
 
-  
